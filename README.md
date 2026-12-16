@@ -1,16 +1,13 @@
 # Kacey Studies Coats
 
-A bright, playful portfolio built with React, TypeScript, Vite and Tailwind.
+Kacey Yount's dog grooming portfolio, styled like a vintage illustrated field guide.
 
-Background, title text, buttons and project gallery use components from [ReactDrops](https://reactdrops.dev).
-
-All personal content lives in `src/content.ts` (placeholders are marked `TODO`). Photos go in `public/images/`.
+Plain HTML, CSS and JavaScript in `index.html`, with no build step. The brushable fur is drawn with WebGL2. Photos and cutouts are in `images/`.
 
 ## Running locally
 
 ```sh
-npm install
-npm run dev
+python3 -m http.server
 ```
 
-Build with `npm run build`. Pushing to `main` deploys to GitHub Pages via `.github/workflows/deploy.yml` (set Pages source to "GitHub Actions").
+Then open http://localhost:8000. Pushing to `main` deploys to GitHub Pages via `.github/workflows/deploy.yml`.

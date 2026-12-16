@@ -1,18 +1,259 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <meta name="theme-color" content="#ffe0ef" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet" />
-    <title>Kacey Yount · Pet Groomer · Kacey Studies Coats</title>
-    <meta name="description" content="Kacey Yount, pet groomer in the St. Louis / IL area. Double-coat specialist, hand scissoring and Asian fusion cuts." />
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
-</html>
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kacey Yount, Pet Groomer | Kacey Studies Coats</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta name="description" content="Kacey Yount, dog groomer in the St. Louis and Illinois area. A field guide to good haircuts.">
+<meta name="theme-color" content="#3c5645"><meta property="og:image" content="https://i3luu.github.io/Grooming-Portfolio/images/share.png"><meta property="og:type" content="website"><meta property="og:title" content="Kacey Studies Coats"><meta property="og:description" content="Dog groomer in the St. Louis and Illinois area. A field guide to good haircuts."><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Caprasimo&family=Redressed&display=swap" rel="stylesheet">
+<style>
+/* every color on the site comes from this list */
+:root{color-scheme:light;--linen:#3c5645;--deep:#26392e;--paper:#f9e3db;--panel:#8fbcae;--ink:#3b1730;--rose:#b3245c;--butter:#f4c04e;--lilac:#b7a0d8;--blush:#f0a9b4;--e:max(clamp(18px,4vw,48px),calc(50vw - 592px))}
+@property --r{syntax:'<length>';inherits:true;initial-value:0px}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:var(--linen) url(images/cloth.png);color:var(--ink);font:500 18px/1.5 'Alegreya Sans',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Caprasimo,'Cooper Black',Georgia,serif;font-weight:400;line-height:1;margin:0;text-wrap:balance}h2{font-size:clamp(36px,5.4vw,68px)}
+p{margin:0;text-wrap:pretty}img,svg{display:block}a{color:inherit}.hand{font-family:Redressed,'Segoe Script',cursive;font-size:20px;line-height:1.2}
+button{font:inherit;color:inherit;cursor:pointer;white-space:nowrap}:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 24px;border:0;border-radius:4px;background:var(--rose);color:#fff;font-weight:700;text-decoration:none;white-space:nowrap;transition:transform .2s}.btn:hover{transform:translateY(-2px)}
+.wrap{padding-inline:var(--e)}.on{color:var(--paper)}
+.paper{position:relative;background:var(--paper);box-shadow:0 2px 0 #fff6 inset,0 18px 40px -14px #14241bcc}
+.paper::after{content:'';position:absolute;inset:0;background:url(images/grain.png);pointer-events:none;z-index:6}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<!-- flower and insect drawings, reused all over the page -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="flo" overflow="visible"><path d="M0 0C8-15 22-18 33-13L35 11C22 15 8 11 0 0Z" fill="currentColor"/><path d="M0 0C8-15 22-18 33-13L35 11C22 15 8 11 0 0Z" fill="#3b1730" opacity=".22"/><path d="M26-9C18-32 38-46 47-31 56-45 76-30 62-13 53-3 36-1 26-9Z" fill="currentColor"/><path d="M30-12C28-26 38-34 44-26M62-18C64-26 58-32 52-27" fill="none" stroke="#fff" stroke-width="3" opacity=".4" stroke-linecap="round"/><path d="M28 5C18 24 35 38 45 27 52 40 69 34 65 20 78 12 69-5 55 0 44-7 32-3 28 5Z" fill="currentColor"/><path d="M28 5C18 24 35 38 45 27 52 40 69 34 65 20" fill="none" stroke="#3b1730" stroke-width="1.6" opacity=".45"/><ellipse cx="47" cy="3" rx="13" ry="8.5" fill="#f4c04e"/><g fill="#3b1730" opacity=".6"><circle cx="42" cy="2" r="1.3"/><circle cx="47" cy="5" r="1.3"/><circle cx="52" cy="2" r="1.3"/><circle cx="47" cy="-1" r="1.3"/></g><path d="M47-31V-12M34 12V24M55 12 58 25" stroke="#3b1730" stroke-width="1.3" opacity=".4" fill="none"/></symbol>
+<symbol id="bud" overflow="visible"><path d="M0 0C6-14 24-20 36-9 42 0 34 12 20 12 10 12 3 7 0 0Z" fill="currentColor"/><path d="M0 0C5-9 12-12 17-11 15-3 15 5 16 11 8 10 3 6 0 0Z" fill="#6f9152"/></symbol>
+<symbol id="leaf" overflow="visible"><path d="M0 0C10-34 44-58 104-60 92-22 50 6 0 0Z" fill="currentColor"/><path d="M0 0C30-24 62-44 104-60M22-15 24-38M42-30 48-52M62-42 72-56M24-17 48-10M46-32 72-27M66-44 88-42" fill="none" stroke="#26392e" stroke-width="1.6" opacity=".5"/><path d="M8-12C22-38 52-54 92-57" fill="none" stroke="#fff" stroke-width="2" opacity=".22"/></symbol>
+<symbol id="rose" overflow="visible"><g id="rp"><path d="M0 0C-34-14-46-48-26-62-14-70-4-64 0-56 4-64 14-70 26-62 46-48 34-14 0 0Z" fill="currentColor"/><path d="M0-4C-14-12-20-26-14-38M0-4C14-12 20-26 14-38M0-6V-46" stroke="#b3245c" stroke-width="1.4" fill="none" opacity=".5"/></g><use href="#rp" transform="rotate(72)"/><use href="#rp" transform="rotate(144)"/><use href="#rp" transform="rotate(216)"/><use href="#rp" transform="rotate(288)"/><circle r="17" fill="#fff3e6" opacity=".9"/><circle r="8" fill="#a8b15a"/><g fill="none" stroke="#f4c04e" stroke-width="4" stroke-linecap="round"><circle r="15" stroke-dasharray="0 6.28"/><circle r="22" stroke-dasharray="0 8.6"/></g></symbol>
+<symbol id="fly" overflow="visible" viewBox="0 0 40 60"><path d="M0 26C4 4 24-6 38 2 42 14 34 26 18 30 34 32 36 46 28 54 16 60 4 48 0 34Z" fill="#26182b"/><path d="M4 25C8 10 20 2 32 5 34 13 28 21 16 25ZM6 33C14 32 28 34 28 43 27 50 18 52 12 45Z" fill="#cfe06a"/><path d="M12 9 18 24M22 4 24 21M10 35 22 49" stroke="#26182b" stroke-width="2.4"/><circle cx="25" cy="44" r="3" fill="#4aa7d8"/><circle cx="29" cy="11" r="2.4" fill="#4aa7d8"/></symbol>
+<symbol id="comb" viewBox="0 0 60 600" preserveAspectRatio="none"><rect x="22" width="16" height="600" rx="8" fill="#d9dee0"/><rect x="25" width="4" height="600" fill="#fff" opacity=".8"/></symbol>
+</defs></svg>
+
+<style>
+header{position:fixed;inset:0 0 auto;z-index:20;padding:0 var(--e);height:76px;display:flex;justify-content:space-between;align-items:center;gap:20px;color:var(--paper);transition:transform .35s cubic-bezier(.3,.7,.2,1),background .3s,color .3s,height .3s}
+header::after{content:'';position:absolute;inset:auto var(--e) 0;height:5px;border-block:1px solid currentColor;opacity:.4;transition:opacity .3s}
+header.solid{height:64px;background:var(--paper);color:var(--ink);box-shadow:0 8px 24px -12px #14241b99}header.solid::after{inset:auto 0 3px;opacity:.28}header.away{transform:translateY(-110%)}
+.brand{display:flex;align-items:center;gap:13px;font-family:Caprasimo,serif;font-size:24px;line-height:1;text-decoration:none;white-space:nowrap}
+.bf{display:flex;flex:none}.bf svg{width:15px;height:23px;transition:transform .25s}.bf svg:first-child{transform:scaleX(-1)}.brand:hover .bf svg{transform:scaleX(.35)}.brand:hover .bf svg:first-child{transform:scaleX(-.35)}
+nav{display:flex;align-items:center;gap:clamp(18px,2.6vw,36px)}nav a{position:relative;font-size:19px;font-weight:500;text-decoration:none;padding:10px 0;white-space:nowrap}
+nav a svg{position:absolute;left:0;bottom:2px;width:100%;height:9px;overflow:visible;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;clip-path:inset(-4px 100% -4px 0);transition:clip-path .4s cubic-bezier(.3,.7,.2,1)}nav a:hover svg,nav a.on2 svg{clip-path:inset(-4px 0 -4px 0)}header.solid nav a svg{stroke:var(--rose)}
+nav .go{background:var(--rose);color:#fff;font-weight:700;padding:9px 20px;border-radius:4px;transition:background .2s}nav .go:hover{background:#8f1746}
+#m{display:none}
+@media(max-width:900px){header{height:66px}.brand{font-size:21px}#m{display:flex;align-items:center;gap:10px;border:0;background:none;min-height:48px;padding:0 0 0 12px;font-weight:700;color:inherit}#m i{width:24px;height:10px;border-block:2.5px solid currentColor;transition:height .2s}header.open #m i{height:2.5px;border-bottom:0}
+nav{position:absolute;left:0;right:0;top:100%;background:var(--paper);color:var(--ink);flex-direction:column;align-items:stretch;gap:0;padding:8px var(--e) 26px;box-shadow:0 26px 30px -18px #14241bb3;clip-path:inset(0 0 100% 0);visibility:hidden;transition:clip-path .35s cubic-bezier(.3,.7,.2,1),visibility .35s}header.open nav{clip-path:inset(0 0 -40px 0);visibility:visible}
+nav a{font-family:Caprasimo,serif;font-weight:400;font-size:30px;line-height:1.1;padding:15px 0;border-bottom:1px solid #3b173033}nav a svg{display:none}nav .go{margin-top:20px;font:700 20px/1.2 'Alegreya Sans',sans-serif;padding:16px;text-align:center;border:0}}
+.hero{overflow-x:clip;position:relative;min-height:100svh;padding:100px var(--e) 60px;display:grid}
+.hero .paper{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.22fr);min-height:560px}
+.lede{padding:clamp(24px,4vw,56px) 0 clamp(24px,4vw,52px) clamp(22px,4vw,56px);display:flex;flex-direction:column;position:relative;z-index:7}
+h1{font-size:clamp(58px,8.6vw,124px);line-height:.9;margin-right:-1.2em}.lede .sub{font-size:clamp(19px,1.7vw,23px);line-height:1.4;max-width:21em;margin:auto 0 24px;padding-top:24px}
+.lede .row{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center}.lede .row a:last-child{font-weight:700}
+.stage{position:relative;margin:clamp(16px,2.6vw,36px);margin-left:0}
+.pan{position:absolute;inset:0;background:var(--panel)}
+.stage .pl{position:absolute;bottom:-6%;height:118%;width:auto;overflow:visible;transform-origin:50% 100%;animation:grow 1.3s cubic-bezier(.2,.9,.3,1) backwards}
+@keyframes grow{from{transform:scaleY(.1);opacity:0}}
+.stage .pup{position:absolute;bottom:-9%;left:50%;height:96%;width:auto;max-width:none;transform:translateX(-50%);z-index:8;filter:drop-shadow(0 10px 14px #26392e66);animation:rise .9s .35s cubic-bezier(.2,1.3,.4,1) backwards;cursor:pointer;border:0;background:none;padding:0}
+.pup img{height:100%;width:auto;max-width:none}@keyframes rise{from{transform:translate(-50%,16%) scale(.94);opacity:0}}
+.fly{position:absolute;left:0;top:0;z-index:12;width:0;height:0;pointer-events:none;will-change:transform}.fly svg{position:absolute;width:26px;height:39px;top:-20px;transform-origin:0 50%;animation:flap .34s ease-in-out infinite alternate}.fly svg+svg{--s:-1}@keyframes flap{from{transform:scaleX(var(--s,1))}to{transform:scaleX(calc(var(--s,1)*.25))}}
+@media(max-width:860px){.hero{padding-top:82px}.hero .paper{grid-template-columns:1fr;min-height:0}.lede{padding:24px 20px 0}h1{font-size:clamp(54px,18.5vw,104px);margin:0}.lede .sub{margin:14px 0 18px;padding:0}.stage{margin:26px 14px 14px;height:min(112vw,540px)}.stage .pup{height:90%}.stage .pl{max-height:106%}}
+</style>
+<header id="hd"><a class="brand" href="#top"><span class="bf" aria-hidden="true"><svg viewBox="0 0 40 60"><use href="#fly" width="40" height="60"/></svg><svg viewBox="0 0 40 60"><use href="#fly" width="40" height="60"/></svg></span>Kacey Studies Coats</a><button id="m" aria-expanded="false" aria-controls="nav">Menu<i></i></button>
+<nav id="nav" aria-label="Main"><a href="#brush">Brush one<svg viewBox="0 0 100 9" preserveAspectRatio="none" aria-hidden="true"><path vector-effect="non-scaling-stroke" d="M1 5C18 1 30 8 50 5S82 2 99 5"/></svg></a><a href="#plates">The dogs<svg viewBox="0 0 100 9" preserveAspectRatio="none" aria-hidden="true"><path vector-effect="non-scaling-stroke" d="M1 5C18 1 30 8 50 5S82 2 99 5"/></svg></a><a href="#change">Before and after<svg viewBox="0 0 100 9" preserveAspectRatio="none" aria-hidden="true"><path vector-effect="non-scaling-stroke" d="M1 5C18 1 30 8 50 5S82 2 99 5"/></svg></a><a href="#kacey">Kacey<svg viewBox="0 0 100 9" preserveAspectRatio="none" aria-hidden="true"><path vector-effect="non-scaling-stroke" d="M1 5C18 1 30 8 50 5S82 2 99 5"/></svg></a><a class="go" href="https://www.instagram.com/kaceystudiescoats">Book a groom</a></nav></header>
+
+<main id="top">
+<section class="hero"><div class="paper"><div class="lede"><h1>Kacey Studies Coats</h1>
+<p class="sub">A field guide to good haircuts, by Kacey Yount. She grooms dogs of every size around St. Louis and Illinois, by hand and at their own pace.</p>
+<div class="row"><a class="btn" href="https://www.instagram.com/kaceystudiescoats">Book a groom</a><a href="#plates">Meet the dogs</a></div></div>
+<div class="stage" id="stage"><div class="pan"></div><div id="garden"></div>
+<button class="pup" id="pup" aria-label="Startle the butterflies"><img src="images/img12-cut.webp" width="728" height="1068" alt="A fluffy white dog in a bunny bandana, winking, with two butterfly clips in its fur"></button></div></div></section>
+
+<style>
+#brush{padding-block:clamp(96px,12vh,130px);background:var(--deep)}
+.bh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:18px 40px;margin-bottom:28px}.bh p{max-width:34em;font-size:20px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px}.tabs button,.ghost{min-height:46px;border-radius:4px;border:2px solid var(--paper);background:none;color:var(--paper);padding:6px 20px;font-weight:700}.tabs [aria-pressed=true]{background:var(--butter);border-color:var(--butter);color:var(--ink)}
+.fur{position:relative;height:clamp(340px,56vh,540px);overflow:hidden;touch-action:pan-y;cursor:none;user-select:none;-webkit-user-select:none}
+.fur canvas{position:absolute;inset:0;width:100%;height:100%}
+#tool{position:absolute;left:0;top:0;width:120px;height:150px;margin:-34px 0 0 -60px;pointer-events:none;opacity:0;transition:opacity .2s;z-index:3;will-change:transform,opacity}
+.msg{position:absolute;z-index:4;left:50%;top:50%;transform:translate(-50%,-50%);background:var(--paper);color:var(--ink);padding:16px 28px;font-family:Caprasimo,serif;font-size:clamp(22px,3vw,34px);text-align:center;pointer-events:none;transition:opacity .4s,transform .5s;white-space:nowrap}.msg.off{opacity:0;transform:translate(-50%,-30%) scale(.9)}
+.under{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px 60px;margin-top:24px;align-items:start}.under h3{font-size:28px;margin-bottom:8px;color:var(--butter)}
+.meter{height:14px;border-radius:9px;background:#ffffff24;overflow:hidden;margin:8px 0 16px}.meter i{display:block;height:100%;transform:scaleX(0);transform-origin:0 50%;background:var(--butter)}
+@media(max-width:760px){.under{grid-template-columns:1fr}}
+</style>
+<section id="brush" class="on"><div class="wrap"><div class="bh"><div><h2>Go on, brush it</h2><p style="margin-top:14px">Drag across the fur to work the tangles out. Every coat needs something different.</p></div><div class="tabs" id="kinds" role="group" aria-label="Coat type"></div></div></div>
+<div class="fur" id="fur"><canvas id="hair" aria-hidden="true"></canvas><canvas id="fluff" aria-hidden="true"></canvas><div class="msg" id="msg">Drag to brush</div>
+<svg id="tool" viewBox="0 0 120 150" aria-hidden="true"><path d="M10 20H118V62H74V150H54V66H10Z" fill="#1a0f14" opacity=".22" transform="translate(3 7)"/><rect x="50" y="46" width="20" height="100" rx="10" fill="#b3245c"/><rect x="54" y="56" width="5" height="80" rx="2.5" fill="#fff" opacity=".35"/><rect x="6" y="8" width="108" height="50" rx="12" fill="#f4c04e"/><rect x="13" y="15" width="94" height="36" rx="7" fill="#f9e3db"/><g stroke="#7c8a90" stroke-width="2.4" stroke-linecap="round" id="pins"></g></svg></div>
+<div class="wrap"><div class="under"><div aria-live="polite"><h3 id="kt"></h3><p id="kd"></p></div><div><span class="hand" id="pc">0% brushed</span><div class="meter"><i id="mt"></i></div><button class="ghost" id="auto">Brush it for me</button> <button class="ghost" id="muss">Mess it up again</button></div></div></div></section>
+
+<style>
+#plates{padding-block:clamp(96px,12vh,130px) clamp(50px,7vh,80px)}
+.ph{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:18px 40px;margin-bottom:30px}.ph p{max-width:30em;margin-top:14px;font-size:20px}.ar{display:flex;gap:8px}.ar button{width:54px;height:54px;border-radius:4px;border:2px solid var(--paper);background:none;color:var(--paper);display:grid;place-items:center}
+#rail{display:flex;gap:26px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px var(--e) 40px;scroll-padding-inline:var(--e);scrollbar-width:thin;scrollbar-color:var(--butter) transparent}
+.plate{flex:0 0 min(430px,82vw);scroll-snap-align:start;padding:18px 18px 20px;display:flex;flex-direction:column;overflow:hidden}
+.view{position:relative;height:min(500px,118vw);border:0;padding:0;background:none;display:block;width:100%;cursor:zoom-in;overflow:hidden}
+.view::before{content:'';position:absolute;inset:9% 0 12%;background:var(--c)}.view .pl{position:absolute;bottom:9%;overflow:visible;height:88%;width:auto}
+.spec{position:absolute;bottom:2%;left:50%;transform:translateX(-50%);--r:0px;transition:--r .55s cubic-bezier(.5,0,.2,1)}.spec .cut{width:100%;height:100%;filter:drop-shadow(0 8px 9px #26392e59)}
+.spec .ph2{position:absolute;max-width:none;clip-path:circle(var(--r) at var(--x,50%) var(--y,50%))}
+.view:hover .spec{--r:78px}.view.open .spec{--r:1300px}.view.open{cursor:zoom-out}
+.plate h3{font-size:27px;margin:14px 0 4px}.plate .hand{color:var(--rose);font-size:20px}.plate p{margin-top:6px}
+@media(hover:hover){.tp{display:none}}@media(hover:none){.hv{display:none}.view:hover:not(.open) .spec{--r:0px}}
+</style>
+<section id="plates"><div class="wrap ph on"><div><h2>The dogs, so far</h2><p>A few of the dogs Kacey has groomed. <span class="hv">Hover over one to peek at the salon behind it, or click</span><span class="tp">Tap one</span> to see the full photo.</p></div><div class="ar"><button id="pv" aria-label="Previous dogs"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="margin-right:3px"><path d="M14 4 7 11l7 7"/></svg></button><button id="nx" aria-label="More dogs"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="margin-left:3px"><path d="m8 4 7 7-7 7"/></svg></button></div></div>
+<div id="rail" tabindex="0" role="region" aria-label="Groomed dogs"></div></section>
+
+<style>
+#cut{background:var(--butter);padding-block:clamp(96px,12vh,130px);overflow:clip}
+.an{position:relative;max-width:1100px;margin:30px auto 0;aspect-ratio:1000/640}.an img{position:absolute;left:21.8%;top:4.5%;height:94%;width:auto;filter:drop-shadow(0 12px 14px #8a5a0066)}
+.an svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}.an path{fill:none;stroke:var(--ink);stroke-width:2;stroke-dasharray:1;stroke-dashoffset:0}.an circle{fill:var(--rose)}
+.an .n{position:absolute;width:20%}.an h3{font-size:clamp(19px,2vw,25px);margin-bottom:6px}.an .n p{line-height:1.35}
+.js .an path{stroke-dashoffset:1;transition:stroke-dashoffset 1s}.js .an .n{opacity:0;transition:opacity .6s .6s}.js .an.in path{stroke-dashoffset:0}.js .an.in .n{opacity:1}
+.love{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 40px;margin-top:54px;border-top:2px solid var(--ink);padding-top:30px}.love h3{font-size:24px;margin-bottom:8px}
+@media(max-width:760px){.an{aspect-ratio:auto;display:grid;gap:18px}.an img{position:static;height:auto;width:88%;margin:auto}.an svg{display:none}.an .n{position:static;width:auto}.love{grid-template-columns:1fr}}
+</style>
+<section id="cut"><div class="wrap"><h2>Anatomy of a teddy bear cut</h2>
+<div class="an" id="an"><img src="images/img5-cut.webp" width="683" height="726" alt="A white doodle with a teddy bear cut, standing side on" loading="lazy">
+<svg viewBox="0 0 1000 640" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M190 196C240 180 280 196 318 236"/><path pathLength="1" d="M190 470C220 455 240 455 262 466"/><path pathLength="1" d="M806 96C760 66 720 60 668 72"/><path pathLength="1" d="M806 330C790 310 780 290 762 262"/><circle cx="318" cy="236" r="6"/><circle cx="262" cy="466" r="6"/><circle cx="668" cy="72" r="6"/><circle cx="762" cy="262" r="6"/></svg>
+<div class="n" style="left:0;top:26%"><h3>Short on the body</h3><p>Clipping the body short keeps the coat from tangling and makes brushing at home a lot easier.</p></div><div class="n" style="left:0;top:69%"><h3>Fuller legs</h3><p>The legs keep a little more length, then get scissored into soft, rounded columns.</p></div><div class="n" style="left:81.6%;top:10%"><h3>A round teddy bear face</h3><p>The head is shaped by hand with scissors until it looks round from every side.</p></div><div class="n" style="left:81.6%;top:49%"><h3>Soft, rounded ears</h3><p>The ears are trimmed so they blend right into the cheeks.</p></div></div>
+<div class="love"><div><h3>Asian fusion cuts</h3><p>These are Kacey's favorite to do, with their round faces, big fluffy legs and a lot of careful scissor work.</p></div><div><h3>Double coats</h3><p>Huskies, Shepherds, Goldens and similar breeds. Kacey takes her time clearing out the loose undercoat so the coat stays healthy.</p></div><div><h3>Nervous dogs and puppies</h3><p>Some dogs need extra patience, like rescues and puppies getting their very first cut. Kacey goes at whatever pace the dog is comfortable with.</p></div></div></div></section>
+
+<style>
+#change{padding-block:clamp(96px,12vh,130px)}
+.ba{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.5fr);gap:26px;margin-top:34px;align-items:stretch}
+.sl{padding:16px}.sl>div{position:relative;height:clamp(320px,60vh,560px);overflow:hidden;--v:50%}.sl img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;user-select:none}
+.sl .b{clip-path:inset(0 calc(100% - var(--v)) 0 0)}.sl .comb{position:absolute;left:var(--v);top:-2%;height:104%;width:60px;margin-left:-30px;pointer-events:none;filter:drop-shadow(0 3px 5px #0007)}
+.sl .teeth{position:absolute;left:var(--v);top:0;bottom:0;width:34px;background:repeating-linear-gradient(#d9dee0 0 4px,#0000 4px 10px);pointer-events:none;filter:drop-shadow(0 2px 2px #0006);clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}
+.sl input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0;touch-action:pan-y}.sl div:focus-within{outline:3px solid var(--butter);outline-offset:3px}
+.sl .t{position:absolute;bottom:12px;background:var(--paper);padding:4px 14px;font-size:20px;pointer-events:none}.sl .t.l{left:12px}.sl .t.r2{right:12px}
+@media(max-width:760px){.ba{grid-template-columns:1fr}.sl>div{height:112vw}.sl.w>div{height:70vw}}
+</style>
+<section id="change"><div class="wrap"><h2 class="on">Drag the comb</h2><div class="ba" id="ba"></div></div></section>
+
+<style>
+#kacey{background:var(--blush);padding-block:clamp(96px,12vh,130px);overflow:clip}
+.me{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px clamp(40px,7vw,100px);align-items:center}
+.pics{position:relative;aspect-ratio:1/.98}.snap{position:absolute;background:#fff;padding:12px 12px 14px;box-shadow:0 14px 26px -10px #7a2744aa}.snap img{width:100%;height:auto}.snap .hand{padding:10px 0 0 6px}.snap::before{content:'';position:absolute;left:50%;top:-14px;width:96px;height:28px;margin-left:-48px;background:var(--butter);opacity:.85;transform:rotate(-3deg)}
+.me p+p{margin-top:16px}.me .tx{font-size:20px;margin-top:20px}
+.path{list-style:none;margin:34px 0 0;padding:0;display:grid;gap:0}.path li{position:relative;padding:0 0 20px 34px}.path li::before{content:'';position:absolute;left:5px;top:10px;bottom:-10px;width:3px;background:var(--rose)}.path li:last-child::before{display:none}.path li::after{content:'';position:absolute;left:-2px;top:5px;width:17px;height:17px;border-radius:50%;background:var(--rose);border:4px solid var(--blush)}.path b{font-family:Caprasimo,serif;font-weight:400;font-size:22px;display:block}.path li:last-child::after{background:var(--butter)}
+@media(max-width:800px){.me{grid-template-columns:1fr}.pics{max-width:480px}}
+footer{position:relative;background:var(--linen) url(images/cloth.png);color:var(--paper);padding-top:clamp(70px,11vh,130px);overflow:clip}
+.end{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:30px;align-items:end}.end h2{font-size:clamp(44px,7vw,92px)}.end .tx{padding-bottom:70px}.end p{font-size:21px;margin:18px 0 26px;max-width:26em}
+.laugh{position:relative;align-self:end}.laugh img{width:100%;height:auto;max-width:520px;margin:auto;position:relative;z-index:2}.laugh svg{position:absolute;bottom:0;overflow:visible}
+#puff{cursor:pointer;z-index:3}.base{background:var(--deep);padding:18px var(--e);display:flex;flex-wrap:wrap;gap:8px 30px;justify-content:space-between;font-size:16px;position:relative;z-index:4}
+@media(max-width:800px){.laugh{margin-top:70px}.laugh svg{max-height:112%}.end{grid-template-columns:1fr}.end .tx{padding-bottom:0}}
+</style>
+<section id="kacey"><div class="wrap me"><div class="pics"><figure class="snap" style="margin:0;width:80%;left:0;top:4%;transform:rotate(-3deg)"><img src="images/kaceyimg.jpg" width="640" height="426" loading="lazy" alt="Kacey drying a small white dog on the grooming table"><figcaption class="hand">Blow-dry day</figcaption></figure><figure class="snap" style="margin:0;width:46%;right:0;bottom:0;transform:rotate(5deg)"><img src="images/img9.jpg" width="920" height="1089" loading="lazy" alt="Kacey outdoors with a dog yawning right in front of her face"><figcaption class="hand">Up close with a yawn</figcaption></figure></div>
+<div><h2>Hi, I'm Kacey</h2><div class="tx"><p>I've been grooming dogs around Illinois and Missouri for 7 years. I love coats the way some people love plants: how they grow, what they need, and how good they can look with some patience and sharp scissors.</p></div>
+<ul class="path"><li><b>PetSmart</b>Where I got my start and learned the foundations.</li><li><b>Wolfgang's Pet Stop</b>Where you'll find me now.</li><li><b>Master Groomer</b>Working toward my National Certified Master Groomer certification.</li></ul></div></div></section>
+</main>
+<footer><div class="wrap end"><div class="tx"><h2>Got a coat worth studying?</h2><p>Send a photo of your dog and tell me what you have in mind. I'll help you pick the right cut.</p><a class="btn" href="https://www.instagram.com/kaceystudiescoats">Message @kaceystudiescoats</a></div>
+<div class="laugh"><svg id="sun" aria-hidden="true"></svg><svg id="puff" role="button" tabindex="0" aria-label="Blow the dandelion"></svg><img src="images/img10-cut.webp" width="661" height="592" loading="lazy" alt="A Pomeranian laughing with its eyes shut"></div></div>
+<div class="base"><span>Kacey Yount, pet groomer. St. Louis and Illinois.</span><span>All the flowers here are safe around dogs.</span></div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],calm=matchMedia('(prefers-reduced-motion:reduce)').matches;document.documentElement.classList.add('js');
+let sd=7;const rnd=(a=1,b=0)=>{sd=(sd*16807)%2147483647;return b+(sd/2147483647)*(a-b)};
+const u=(id,x,y,s,r=0,c='',fx=1)=>`<use href="#${id}" transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${r.toFixed(1)}) scale(${(s*fx).toFixed(2)} ${s.toFixed(2)})" style="color:${c}"/>`;
+const svg=(w,h,body,st='')=>`<svg class="pl" viewBox="0 0 ${w} ${h}" style="${st}" aria-hidden="true">${body}</svg>`;
+const G=['#5f8a4e','#4d7a4a','#759a55'];
+/* tall snapdragon spike: big open flowers low down, tight buds at the tip */
+function snap(cols,bend=30){let b='',X=t=>150+Math.sin(t*2.2)*bend,Y=t=>790-t*760;let p=`M${X(0)} ${Y(0)}`;for(let t=.05;t<=1;t+=.05)p+=`L${X(t).toFixed(1)} ${Y(t).toFixed(1)}`;
+ for(let i=0;i<7;i++){const t=.02+i*.052,s=i%2?1:-1;b+=u('leaf',X(t),Y(t),1.15-i*.07,s>0?rnd(6,-16):rnd(16,-6),G[i%3],s)}
+ b=`<path d="${p}" fill="none" stroke="#557a45" stroke-width="9" stroke-linecap="round"/>`+b;
+ for(let i=13;i>=0;i--){const t=.4+i*.043,k=1.12-i*.062,c=cols[i%cols.length],id=i>9?'bud':'flo';if(id=='flo'&&i%2==0)b+=u('flo',X(t)-8,Y(t)+6,k*.95,78+rnd(16,-16),cols[(i+1)%cols.length]);for(const s of[-1,1])b+=u(id,X(t),Y(t)+(s>0?10:0),k,s*rnd(-4,-20),c,s)}
+ return svg(300,800,b+u('bud',X(.99),Y(.99),.5,-88,cols[0]),'')}
+function dogrose(c){let b='<path d="M150 800C120 620 190 520 140 380S170 190 150 120M142 400C90 340 80 300 70 250M152 520C210 470 230 430 238 380" fill="none" stroke="#6b7a45" stroke-width="7" stroke-linecap="round"/>';
+ for(const[x,y,r,s]of[[150,700,-10,1],[148,640,12,-1],[165,560,-20,1],[140,470,0,-1],[150,300,-10,1],[160,230,20,-1],[90,320,10,-1],[225,430,-10,1]])b+=u('leaf',x,y,.75,r,G[(x+y)%3],s);
+ return svg(300,800,b+u('rose',150,118,1.25,8,c)+u('rose',68,244,.95,-20,c)+u('rose',240,372,1.05,30,c)+u('rose',120,520,.7,50,c))}
+function sunflower(){let b='<path d="M150 800C135 600 168 430 150 230" fill="none" stroke="#557a45" stroke-width="13" stroke-linecap="round"/>'+u('leaf',150,640,1.35,-8,G[1])+u('leaf',148,560,1.3,10,G[0],-1)+u('leaf',152,440,1,-14,G[2]);let f='';for(let k=0;k<2;k++)for(let i=0;i<20;i++)f+=`<path d="M0-40C-17-70-13-106 0-${126-k*14} 13-106 17-70 0-40Z" transform="rotate(${i*18+k*9})" fill="${k?'#ffd062':'#eaa52c'}" stroke="#a8660f" stroke-width="1.2" stroke-opacity=".5"/>`;f+='<circle r="54" fill="#4b2418"/>';for(let i=0;i<150;i++){const r=4.1*Math.sqrt(i),a=i*2.39996;f+=`<circle cx="${(Math.cos(a)*r).toFixed(1)}" cy="${(Math.sin(a)*r).toFixed(1)}" r="1.9" fill="${i<50?'#a8b15a':'#8d5632'}"/>`}return svg(300,800,b+`<g transform="translate(150 160)">${f}</g>`)}
+function dandelion(){let b='<path d="M150 800C160 620 138 480 150 262" fill="none" stroke="#8ba35e" stroke-width="7"/>'+[[-1,0,1.2],[1,-6,1.25],[-1,22,.9],[1,24,.95]].map(([s,r,k])=>u('leaf',150,792,k,r*s,G[1],s)).join('');for(let i=0;i<74;i++){const a=i*2.39996,r=34+78*Math.sqrt((i+1)/74),x=Math.cos(a)*r,y=Math.sin(a)*r,d=a*180/Math.PI+90;let t='';for(let k=-3;k<=3;k++)t+=`M0 0L${k*4} ${-15+Math.abs(k)*1.6}`;b+=`<g class="seed" transform="translate(${(150+x).toFixed(1)} ${(230+y).toFixed(1)}) rotate(${d.toFixed(1)})"><g><path d="M0 0V24" stroke="#e9dcc4" stroke-width="1.2"/><path d="${t}" stroke="#fffaf2" stroke-width="1.5" stroke-linecap="round"/><ellipse cy="25" rx="1.7" ry="4" fill="#7c5636"/></g></g>`}return b+'<circle cx="150" cy="230" r="15" fill="#c9b27a"/>'}
+const PINK=['#d6336c','#e8638e','#c22560'],BUT=['#f7cf6a','#f2b53f','#fbe0a0'],LIL=['#a98bd6','#8f6cc4','#c6b1e8'],WHT=['#fff6ee','#fde3dc','#ffffff'];
+const at=(s,st)=>s.replace('style=""',`style="${st}"`);
+$('#garden').innerHTML=at(snap(LIL,-24),'left:-5%;height:98%;animation-delay:.25s')+at(dogrose('#f7b9c6'),'left:13%;height:84%;animation-delay:.45s')+at(snap(PINK,26),'right:-9%;height:113%;animation-delay:.1s')+at(snap(BUT,-18),'right:16%;height:100%;animation-delay:.35s');
+
+/* butterflies wander, and leave in a hurry if you get close */
+const stage=$('#stage'),flies=[0,1,2,3].map(i=>{const e=document.createElement('div');e.className='fly';e.innerHTML='<svg viewBox="0 0 40 60"><use href="#fly" width="40" height="60"/></svg>'.repeat(2);stage.append(e);return{e,x:80+i*110,y:40+i*60,vx:0,vy:0,t:i*2.1,s:[1,.75,.85,.65][i]}});let mx=-999,my=-999,vis=true;
+stage.parentNode.addEventListener('pointermove',e=>{const r=stage.getBoundingClientRect();mx=e.clientX-r.left;my=e.clientY-r.top});stage.parentNode.addEventListener('pointerleave',()=>mx=-999);
+const scare=()=>flies.forEach(f=>{f.vx+=rnd(16,-16);f.vy-=rnd(16,6)});$('#pup').onclick=scare;
+function fly(){if(vis&&!document.hidden){const w=stage.clientWidth,h=stage.clientHeight;for(const f of flies){f.t+=.016;f.vx+=Math.cos(f.t*.9+f.s*9)*.06+(w*(.5+.46*Math.sin(f.t*.31+f.s*20))-f.x)*.0004;f.vy+=Math.sin(f.t*1.7+f.s*5)*.07+(h*(.3+.3*Math.cos(f.t*.43+f.s*12))-f.y)*.0005;const dx=f.x-mx,dy=f.y-my,d=Math.hypot(dx,dy);if(d<110){f.vx+=dx/d*.9;f.vy+=dy/d*.9}f.vx*=.965;f.vy*=.965;f.x+=f.vx;f.y+=f.vy;f.e.style.transform=`translate(${f.x.toFixed(1)}px,${f.y.toFixed(1)}px) rotate(${(Math.atan2(f.vx,2.2)*38).toFixed(1)}deg) scale(${f.s})`}}if(!calm)requestAnimationFrame(fly)}
+new IntersectionObserver(e=>vis=e[0].isIntersecting).observe(stage);fly();
+const hd=$('#hd'),menu=o=>{hd.classList.toggle('open',o);hd.classList.toggle('solid',o||scrollY>40);$('#m').setAttribute('aria-expanded',o)};$('#m').onclick=()=>menu(!hd.classList.contains('open'));$('#nav').onclick=e=>{if(e.target.closest('a'))menu(false)};document.addEventListener('keydown',e=>{if(e.key=='Escape')menu(false)});
+/* the bar turns to paper once you scroll, and steps aside while you read */
+let sy=scrollY;addEventListener('scroll',()=>{const y=scrollY,o=hd.classList.contains('open');hd.classList.toggle('solid',o||y>40);if(Math.abs(y-sy)>6){hd.classList.toggle('away',!o&&y>sy&&y>320&&!hd.contains(document.activeElement));sy=y}},{passive:true});hd.addEventListener('focusin',()=>hd.classList.remove('away'));hd.classList.toggle('solid',scrollY>40);
+{const o=new IntersectionObserver(es=>es.forEach(e=>$(`#nav a[href="#${e.target.id}"]`).classList.toggle('on2',e.isIntersecting)),{rootMargin:'-45% 0px -54% 0px'});['brush','plates','change','kacey'].forEach(i=>o.observe($('#'+i)))}
+
+/* ---------- the fur you can brush ---------- */
+const K=[{n:'Double',t:'Double coats',d:"Two coats in one: a soft, woolly undercoat with longer guard hairs on top. Most of the work is lifting out the loose undercoat so air can reach the skin.",bg:'#8d5a30',root:'#6d4222',c:['#9a6436','#b27a46','#c58f58','#dcb381'],L:[34,66],den:1,tuft:'#f6e6cc'},
+{n:'Curly',t:'Curly coats',d:"Loose hair gets caught in the curls instead of falling out, so knots start right at the skin. The trick is brushing all the way down, one small section at a time.",bg:'#d9c3a8',root:'#b89a78',c:['#cfb596','#e0cab0','#efdfca','#fbf2e6'],L:[7,13],den:.8,curl:1,tuft:'#fff'},
+{n:'Silky',t:'Silky coats',d:"Long, fine and very easy to tangle, mostly behind the ears and under the collar. Gentle and often beats hard and rarely.",bg:'#6d6471',root:'#4f4753',c:['#776e7c','#8f8693','#aba2ad','#c9c1c9'],L:[80,140],den:.62,tuft:'#e9e2ea'}];
+const fur=$('#fur'),cv=$('#hair'),fc=$('#fluff'),f2=fc.getContext('2d'),tool=$('#tool'),SEG=7;let kind=0,H,S,N=0,W=0,HH=0,rows,sum=0,puffs=[],done=false,raf=0,moved=true,run=0,dpr=1;
+$('#kinds').innerHTML=K.map((k,i)=>`<button data-k="${i}">${k.n}</button>`).join('');$('#pins').innerHTML=Array.from({length:44},(_,i)=>`<path d="M${20+(i%11)*8} ${20+(i/11|0)*8}v4"/>`).join('');
+/* each hair is one instance: H never changes (spot, length, shade), S is what the brush changes (angle, tangle) */
+const gl=cv.getContext('webgl2',{antialias:true,alpha:false,powerPreference:'high-performance'});let P,U,bH,bS;
+if(gl){const sh=(t,x)=>{const o=gl.createShader(t);gl.shaderSource(o,x);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS))console.error(gl.getShaderInfoLog(o));return o};P=gl.createProgram();
+ gl.attachShader(P,sh(gl.VERTEX_SHADER,`#version 300 es
+ layout(location=0) in vec2 v;layout(location=1) in vec4 h;layout(location=2) in vec3 s;uniform vec2 res;uniform float curl,wid;out float t;out float sd;
+ vec2 at(float t){float L=h.z,a=s.x,k=s.y,n=s.z;if(curl>.5){float r=L*(1.-.35*k),b=a+n*2.+t*(5.2-k*2.);return vec2(cos(b),sin(b))*r*(1.+.25*t);}L*=1.-.42*k;float e=a+n*1.5*k,m=a+n*(.12+1.5*k);return 2.*(1.-t)*t*vec2(cos(m),sin(m))*L*.6+t*t*vec2(cos(e),sin(e))*L;}
+ void main(){t=v.x;sd=h.w;vec2 p=at(t),d=at(min(t+.04,1.04))-at(t-.04);d=normalize(d+1e-5);float w=wid*(curl>.5?1.-.45*t:1.08-.95*t)*(.75+.6*fract(h.w*7.3));p+=h.xy+vec2(-d.y,d.x)*v.y*w;gl_Position=vec4(p.x/res.x*2.-1.,1.-p.y/res.y*2.,0,1);}`));
+ gl.attachShader(P,sh(gl.FRAGMENT_SHADER,`#version 300 es
+ precision mediump float;in float t;in float sd;uniform vec3 c0,c1,c2;out vec4 o;void main(){vec3 tip=mix(c1,c2,sd*sd);o=vec4(mix(c0,tip,smoothstep(0.,.75,t)*.85+.15*sd),1);}`));
+ gl.linkProgram(P);gl.useProgram(P);U=n=>gl.getUniformLocation(P,n);const q=[];for(let i=0;i<=SEG;i++)q.push(i/SEG,-1,i/SEG,1);const b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(q),gl.STATIC_DRAW);gl.enableVertexAttribArray(0);gl.vertexAttribPointer(0,2,gl.FLOAT,false,0,0);
+ bH=gl.createBuffer();bS=gl.createBuffer();for(const[l,x,n]of[[1,bH,4],[2,bS,3]]){gl.bindBuffer(gl.ARRAY_BUFFER,x);gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,n,gl.FLOAT,false,0,0);gl.vertexAttribDivisor(l,1)}cv.addEventListener('webglcontextlost',e=>e.preventDefault());cv.addEventListener('webglcontextrestored',()=>location.reload())}
+const rgb=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)/255),g2=gl?null:cv.getContext('2d');
+function seed(){run++;tool.style.opacity=0;const k=K[kind],sk=k.n=='Silky';dpr=Math.min(devicePixelRatio||1,1.5);W=fur.clientWidth;HH=fur.clientHeight;for(const c of[cv,fc]){c.width=W*dpr;c.height=HH*dpr}
+ N=gl?Math.min(26000,Math.round((W+60)*(HH+120)/(k.curl?34:sk?40:26))):Math.min(3500,Math.round(W*HH/150));const ys=new Float32Array(N);for(let i=0;i<N;i++)ys[i]=Math.random()*(HH+120)-90;ys.sort().reverse();H=new Float32Array(N*4);S=new Float32Array(N*3);rows=[];
+ for(let i=0;i<N;i++){const x=Math.random()*(W+60)-30,y=ys[i],b=Math.max(0,Math.floor((y+100)/16));while(rows.length<=240)rows.push([1e9,-1]);rows[b][0]=Math.min(rows[b][0],i);rows[b][1]=i;
+  const cx=Math.round(x/34+Math.random()*.9),cy=Math.round(y/30+Math.random()*.9),cl=Math.sin(cx*12.9+cy*78.2)*43758.5,cn=(cl-Math.floor(cl))*2-1;
+  H.set([x,y,k.L[0]+Math.random()*(k.L[1]-k.L[0]),Math.random()],i*4);S.set([1.57+Math.sin(x/170+Math.cos(y/130)*1.7)*.75+cn*.35+(Math.random()-.5)*.25,1,cn*.75+(Math.random()-.5)*.5],i*3)}
+ sum=N;done=false;puffs=[];if(gl){gl.viewport(0,0,cv.width,cv.height);gl.uniform2f(U('res'),W,HH);gl.uniform1f(U('curl'),k.curl?1:0);gl.uniform1f(U('wid'),k.curl?1.5:sk?1.15:1.6);gl.uniform3fv(U('c0'),rgb(k.root));gl.uniform3fv(U('c1'),rgb(k.c[1]));gl.uniform3fv(U('c2'),rgb(k.c[3]));gl.bindBuffer(gl.ARRAY_BUFFER,bH);gl.bufferData(gl.ARRAY_BUFFER,H,gl.STATIC_DRAW);gl.bindBuffer(gl.ARRAY_BUFFER,bS);gl.bufferData(gl.ARRAY_BUFFER,S,gl.DYNAMIC_DRAW)}
+ $('#kt').textContent=k.t;$('#kd').textContent=k.d;$$('#kinds button').forEach((b,i)=>b.setAttribute('aria-pressed',i==kind));$('#msg').textContent='Drag to brush';$('#msg').classList.remove('off');moved=true;meter();wake()}
+function meter(){const p=Math.min(100,Math.round((1-sum/N)*117));$('#mt').style.transform=`scaleX(${p/100})`;$('#pc').textContent=p+'% brushed';if(p>=96&&!done){done=true;$('#msg').textContent='Good dog. All done!';$('#msg').classList.remove('off');if(!calm)for(let i=0;i<70;i++)puffs.push({x:W/2+(Math.random()-.5)*W*.5,y:HH*.6,vx:(Math.random()-.5)*9,vy:-4-Math.random()*9,l:1,r:5+Math.random()*8,c:['#d6336c','#f4c04e','#f9e3db','#b7a0d8'][i%4],p:1,a:Math.random()*6});wake()}}
+function paint(){const k=K[kind];if(gl){const c=rgb(k.root);gl.clearColor(c[0],c[1],c[2],1);gl.clear(gl.COLOR_BUFFER_BIT);gl.bindBuffer(gl.ARRAY_BUFFER,bS);gl.bufferSubData(gl.ARRAY_BUFFER,0,S);gl.drawArraysInstanced(gl.TRIANGLE_STRIP,0,SEG*2+2,N);return}
+ const g=g2;g.setTransform(dpr,0,0,dpr,0,0);g.fillStyle=k.bg;g.fillRect(0,0,W,HH);g.lineCap='round';g.lineWidth=k.curl?3:3.4;for(let c=0;c<4;c++){g.strokeStyle=k.c[c];g.beginPath();for(let i=c;i<N;i+=4){const x=H[i*4],y=H[i*4+1],a=S[i*3],t=S[i*3+1],n=S[i*3+2],L=H[i*4+2]*(1-.4*t),e=a+n*1.5*t;g.moveTo(x,y);if(k.curl)g.arc(x,y,L,a,a+4);else g.lineTo(x+Math.cos(e)*L,y+Math.sin(e)*L)}g.stroke()}}
+let fl=false;function fluff(){const k=K[kind],g=f2;if(!puffs.length&&!fl)return;fl=puffs.length>0;g.setTransform(dpr,0,0,dpr,0,0);g.clearRect(0,0,W,HH);for(const p of puffs){p.x+=p.vx;p.y+=p.vy;p.vx*=.97;p.vy+=p.p?.28:-.03;p.a+=.05;p.l-=p.p?.012:.018;if(p.l<=0)continue;g.globalAlpha=Math.min(1,p.l*1.6);if(p.p){g.fillStyle=p.c;g.beginPath();g.ellipse(p.x,p.y,p.r,p.r*.55,p.a,0,7);g.fill()}else{g.strokeStyle=k.tuft;g.lineWidth=1.3;g.beginPath();for(let q=0;q<9;q++){const a=p.a+q*.7;g.moveTo(p.x,p.y);g.quadraticCurveTo(p.x+Math.cos(a)*p.r,p.y+Math.sin(a)*p.r,p.x+Math.cos(a+.8)*p.r*1.5,p.y+Math.sin(a+.8)*p.r*1.5)}g.stroke()}}g.globalAlpha=1;puffs=puffs.filter(p=>p.l>0)}
+/* the pointer only records where it is; all the work happens once per frame */
+let lx=0,ly=0,px=0,py=0,has=false,tilt=0,mt=0,auto=null;
+function tick(){raf=0;if(auto)auto();if(has&&(px!=lx||py!=ly))stroke(px,py);if(moved){paint();moved=false;if(++mt%4==0)meter()}fluff();if(auto||fl||puffs.length||moved)wake()}
+function wake(){if(!raf)raf=requestAnimationFrame(tick)}
+function comb(x,y,dx=0){tilt+=(Math.max(-24,Math.min(24,dx*1.1))-tilt)*.3;tool.style.transform=`translate3d(${x}px,${y}px,0) rotate(${tilt}deg)`}
+function stroke(x,y){const dx=x-lx,dy=y-ly,d=Math.hypot(dx,dy);if(d<1.5)return;const R=W<700?52:74,R2=R*R,a=Math.atan2(dy,dx),st=Math.min(14,Math.max(1,Math.ceil(d/26)));
+ for(let s=1;s<=st;s++){const cx=lx+dx*s/st,cy=ly+dy*s/st-12,b0=Math.max(0,Math.floor((cy-R+100)/16)),b1=Math.min(240,Math.floor((cy+R+100)/16));for(let b=b0;b<=b1;b++)for(let i=rows[b][0];i<=rows[b][1];i++){const ex=H[i*4]-cx;if(ex>R||ex<-R)continue;const ey=H[i*4+1]-cy,q=ex*ex+ey*ey;if(q>R2)continue;const f=(1-q/R2)*.5,o=i*3;let da=a-S[o];if(da>3.1416||da<-3.1416)da=Math.atan2(Math.sin(da),Math.cos(da));S[o]+=da*f;const w=S[o+1],n=w*(1-f*.95);S[o+1]=n;sum-=w-n;if(w>.55&&n<=.55&&!calm&&puffs.length<46&&Math.random()<.012)puffs.push({x:H[i*4],y:H[i*4+1],vx:Math.cos(a)*2+(Math.random()-.5)*2,vy:-1-Math.random()*1.5,l:1,r:5+Math.random()*7,a:Math.random()*6})}}
+ comb(x,y,dx);lx=x;ly=y;moved=true}
+let box;const pos=e=>{px=e.clientX-box.left;py=e.clientY-box.top};
+fur.onpointerenter=()=>box=fur.getBoundingClientRect();
+fur.onpointerdown=e=>{run++;auto=null;box=fur.getBoundingClientRect();pos(e);lx=px;ly=py;has=true;tool.style.opacity=1;comb(px,py);$('#msg').classList.add('off');if(e.pointerType=='mouse')fur.setPointerCapture(e.pointerId)};
+fur.onpointermove=e=>{if(auto)return;if(!has)box=fur.getBoundingClientRect();pos(e);if(has)wake();else{tool.style.opacity=1;comb(px,py)}};fur.onpointerup=fur.onpointercancel=()=>{if(has&&(px!=lx||py!=ly)){stroke(px,py);wake()}has=false;meter()};fur.onpointerleave=()=>{if(auto)return;has=false;tool.style.opacity=0};
+$('#kinds').onclick=e=>{if(e.target.dataset.k){auto=null;kind=+e.target.dataset.k;seed()}};$('#muss').onclick=()=>{auto=null;seed()};
+$('#auto').onclick=()=>{$('#msg').classList.add('off');tool.style.opacity=1;const step=W<700?44:58;let row=0,x=-40,last=performance.now();lx=x;ly=26;auto=()=>{const n=performance.now(),dt=calm?9e3:Math.min(40,n-last);last=n;let go=W/300*dt;while(go>0){const m=Math.min(go,70);go-=m;x+=m;stroke(x,26+row*step+Math.sin(x/90)*9);if(x>W+50){row++;x=-40;lx=x;ly=26+row*step;if(row*step>HH+20){auto=null;tool.style.opacity=0;meter();return}}}}; wake()};
+let rw=0;new ResizeObserver(()=>{if(Math.abs(fur.clientWidth-rw)>2){rw=fur.clientWidth;seed()}}).observe(fur);
+
+/* ---------- plates ---------- */
+/* file, plate name, label, note, panel color, flowers, where the dog sits in the photo [x0,y0,x1,y1], dog size */
+const D=[['img3','Puppy\'s first cut','Cream puppy','This little one came in for a very first haircut and left looking like a teddy bear.','#8fbcae',()=>at(dogrose('#f7b9c6'),'left:-4%')+at(snap(PINK,20),'right:-4%;height:94%'),[.147,.292,.770,.952],[608,859],82],
+['img2','Bath and tidy','Yorkie','A bath and a light trim to neaten everything up.','#f0a9b4',()=>at(snap(LIL,22),'left:-3%;height:92%')+at(snap(WHT,-20),'right:-2%;height:84%'),[.252,.261,.682,.786],[419,683],80],
+['img11','Full groom','Sheltie','A full groom from nose to tail, finished off with a blue bandana.','#f4c04e',()=>at(dogrose('#e8638e'),'left:-6%;height:80%')+at(dogrose('#f7b9c6'),'right:-5%;height:92%'),[.167,.130,.784,.900],[601,1001],86],
+['img13','Topknot and bow','Shih Tzu','This one wears a longer coat, so the hair gets tied up to keep it out of those eyes.','#b7a0d8',()=>at(snap(BUT,18),'left:-3%;height:90%')+at(sunflower(),'right:-9%;height:94%'),[.066,.168,.852,.957],[767,1025],80],
+['img6','Light tidy','Terrier mix','Sometimes a quick tidy is all a dog needs, especially with ears like these.','#8fbcae',()=>at(sunflower(),'left:-10%;height:84%')+at(snap(PINK,-20),'right:-3%;height:90%'),[.243,.051,.739,.742],[484,899],86],
+['img8','Fresh trim and a bow','White pup','Trimmed short on the body so it\'s easy to brush at home, with the face left nice and fluffy.','#f0a9b4',()=>at(dogrose('#fff1ee'),'left:-5%;height:92%')+at(snap(LIL,18),'right:-3%'),[.124,.118,1,.845],[854,944],78],
+['img4','All smiles','Shih Tzu','Fresh off the grooming table and clearly happy with how it turned out.','#f4c04e',()=>at(snap(PINK,-18),'left:-3%')+at(snap(WHT,18),'right:-2%;height:88%'),[.154,.342,.778,.945],[609,784],76],
+['img14','Big coat, all brushed out','Tricolor','Bigger dogs take more time to brush out, and it\'s worth it when the coat shines like this.','#b7a0d8',()=>at(sunflower(),'left:-8%;height:92%')+at(dogrose('#f7b9c6'),'right:-6%;height:88%'),[.018,.216,.917,.766],[876,715],58],
+['img7','Body trim','Doodle','Clipped short through the body for easy upkeep, with the ears left long.','#8fbcae',()=>at(snap(BUT,20),'left:0;height:92%')+at(dogrose('#e8638e'),'right:-5%;height:84%'),[.262,.123,.861,.812],[778,672],62]];
+$('#rail').innerHTML=D.map(([f,n,l,t,c,pl,b,[w,h],z],i)=>{const bw=b[2]-b[0],bh=b[3]-b[1];return`<article class="plate paper"><button class="view" style="--c:${c}" aria-label="Show the full photo: ${n}, ${l}" aria-pressed="false">${pl()}<span class="spec" style="height:${z}%;aspect-ratio:${w}/${h}"><img class="cut" src="images/${f}-cut.webp" width="${w}" height="${h}" loading="lazy" alt="${l}: ${n.toLowerCase()}"><img class="ph2" src="images/${f}.jpg" loading="lazy" alt="" style="width:${(100/bw).toFixed(1)}%;height:${(100/bh).toFixed(1)}%;left:${(-b[0]/bw*100).toFixed(1)}%;top:${(-b[1]/bh*100).toFixed(1)}%"></span></button><h3>${n}</h3><span class="hand">${l}</span><p>${t}</p></article>`}).join('');
+$$('.view').forEach(v=>{const p=v.querySelector('.ph2'),s=v.querySelector('.spec');const mv=e=>{const r=p.getBoundingClientRect();s.style.setProperty('--x',e.clientX-r.left+'px');s.style.setProperty('--y',e.clientY-r.top+'px')};v.onpointermove=e=>{if(!v.classList.contains('open'))mv(e)};v.onpointerdown=mv;v.onclick=()=>v.setAttribute('aria-pressed',v.classList.toggle('open'))});
+const rail=$('#rail'),by=d=>rail.scrollBy({left:d*(rail.firstElementChild.offsetWidth+26),behavior:calm?'auto':'smooth'});$('#pv').onclick=()=>by(-1);$('#nx').onclick=()=>by(1);
+rail.onkeydown=e=>{if(e.target==rail&&/Arrow(Left|Right)/.test(e.key)){e.preventDefault();by(e.key=='ArrowLeft'?-1:1)}};
+new IntersectionObserver((e,o)=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');o.disconnect()}}),{threshold:.25}).observe($('#an'));
+
+/* ---------- comb slider ---------- */
+$('#ba').innerHTML=[['before1','after1','Cream doodle face, before and after a trim',''],['before','after','White and tan doodle, before and after a trim','w']].map(([b,a,l,c])=>`<div class="sl paper ${c}"><div><img src="images/${a}.jpg" loading="lazy" alt="${l}" draggable="false"><img class="b" src="images/${b}.jpg" loading="lazy" alt="" draggable="false"><span class="teeth"></span><svg class="comb" aria-hidden="true"><use href="#comb" width="60" height="100%"/></svg><span class="t l hand">before</span><span class="t r2 hand">after</span><input type="range" min="0" max="100" value="50" aria-label="${l}. Slide to compare."></div></div>`).join('');
+$$('.sl input').forEach(i=>i.oninput=()=>i.parentNode.style.setProperty('--v',i.value+'%'));
+
+/* ---------- footer garden ---------- */
+const sn=$('#sun');sn.outerHTML=at(sunflower(),'right:-4%;height:128%;width:auto;z-index:1');
+const pf=$('#puff');pf.setAttribute('viewBox','0 0 300 800');pf.style.cssText='left:-6%;height:112%;width:auto';pf.innerHTML=dandelion();
+const blow=()=>{if(calm)return;pf.querySelectorAll('.seed>g').forEach((s,i)=>{if(s.getAnimations().length)return;s.animate([{transform:'none',opacity:1},{transform:`translate(${rnd(90,-90)}px,${rnd(-120,-420)}px) rotate(${rnd(200,-200)}deg)`,opacity:0,offset:.7},{transform:'none',opacity:0,offset:.71},{transform:'none',opacity:1}],{duration:rnd(6200,4200),delay:rnd(500),easing:'cubic-bezier(.2,.6,.4,1)'})})};pf.onclick=blow;pf.onkeydown=e=>{if(e.key=='Enter'||e.key==' '){e.preventDefault();blow()}};
+}
+</script></body></html>

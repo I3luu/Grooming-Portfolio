@@ -22,12 +22,7 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 22
-          cache: npm
-      - run: npm ci
-      - run: npm run build
+      - run: mkdir dist && cp -r index.html favicon.svg images dist/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
